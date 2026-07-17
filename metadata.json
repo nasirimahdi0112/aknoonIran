@@ -1,0 +1,6 @@
+{
+  "name": "Aknoon Iran",
+  "description": "A minimal Android app with a simple welcome screen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
